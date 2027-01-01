@@ -8,7 +8,7 @@ Add a micro-interaction to your portfolio, blog, or 404 page without breaking cl
   <img src="./assets/demo.gif" alt="arrowpuck demo preview" width="720" />
 </p>
 
-- Zero external dependencies: Pure native HTML5 Canvas and ES6+ (<15KB).
+- Zero external dependencies: Pure native HTML5 Canvas and ES6+ (~10KB gzipped / 36KB minified).
 - Non-intrusive: Clicks, scrolling, and text selection pass through uninterrupted.
 - Physics-driven: Parabolic arrow flight and dynamic pendulum target swing.
 - Ambient prompt: Starts as an elegant text link (*Bored?*) and drops the ceiling target on demand.
@@ -16,12 +16,12 @@ Add a micro-interaction to your portfolio, blog, or 404 page without breaking cl
 
 ---
 
-## 1. Quick Start (HTML / CDN)
+## 1. Quick Start (HTML / Local Bundle)
 
-Ideal for Webflow, WordPress, Shopify, or static websites. Paste before `</body>`:
+Copy `dist/arrowpuck.min.js` into your site (or load it from a GitHub release/tag via jsDelivr `@gh/arifsevban/arrowpuck`) and paste before `</body>`:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/arrowpuck/dist/arrowpuck.min.js"></script>
+<script src="./dist/arrowpuck.min.js"></script>
 <script>
   const widget = new ArrowPuck({
     promptText: 'Bored?',
@@ -30,20 +30,20 @@ Ideal for Webflow, WordPress, Shopify, or static websites. Paste before `</body>
 </script>
 ```
 
-Alternatively, UNPKG can be used:
+Or load directly from GitHub via jsDelivr:
 
 ```html
-<script src="https://unpkg.com/arrowpuck/dist/arrowpuck.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/arifsevban/arrowpuck@main/dist/arrowpuck.min.js"></script>
 ```
 
 ---
 
-## 2. Installation (NPM / Modern Frameworks)
+## 2. Installation (GitHub / Modern Frameworks)
 
-Install the package via npm:
+`arrowpuck` is not yet published to the public npm registry. Install directly from GitHub:
 
 ```bash
-npm install arrowpuck
+npm install github:arifsevban/arrowpuck
 ```
 
 ### React / Next.js
